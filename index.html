@@ -260,8 +260,9 @@
           </article>
         </div>
         <figure class="product-upcoming">
-          <img src="./images/Screenshot 2026-12-02 140005.png"
+          <img src="./images/packaging-coming-soon.png"
             alt="မောရိယ မန်းဆေး ထုပ်ပိုးမှုပုံစံအသစ်များ မကြာမီလာမည်" loading="lazy" decoding="async" />
+          <p class="product-upcoming__title">Coming Soon</p>
           <figcaption data-i18n="upcomingPackaging">ထုပ်ပိုးမှုပုံစံအသစ်များ မကြာမီလာမည်</figcaption>
         </figure>
       </div>
@@ -307,7 +308,7 @@
             </article>
             <article class="step-card">
               <div class="step-card__num">04</div>
-              <h3 data-i18n="step4T">လုံခြုံစွာ ထုပ်ပိုးဖြန့်ချိခြင်း</h3>
+              <h3 data-i18n="step4T">လုံခြုံစွာ ထုပ်ပိုးဖြန့်ချီခြင်း</h3>
               <p data-i18n="step4D">မှတ်ပုံတင်အမှတ် 0601 Y 2779 နှင့် ဒေါင်းတံဆိပ် အမှတ်အသားဖြင့် ထုပ်ပိုးဖြန့်ချီပါသည်။
               </p>
             </article>
@@ -396,29 +397,29 @@
           </div>
           <div class="contact-trust">
             <span class="contact-trust__reg">REG: NO - 0601 Y 2779</span>
-            <p>မောရိယ ဆေးတိုက် · ၇၅ လမ်း၊ ၃၂ လမ်းနှင့် ၃၃ လမ်းကြား၊ Mawragyi Quarter၊ မန္တလေးမြို့</p>
+            <p data-i18n="contactTrustAddr">မောရိယ ဆေးတိုက် · ၇၅ လမ်း၊ ၃၂ လမ်းနှင့် ၃၃ လမ်းကြား၊ Mawragyi Quarter၊ မန္တလေးမြို့</p>
           </div>
         </div>
         <form class="panel-card form-grid contact-form" id="contact-form" novalidate>
           <div class="field">
             <label for="c-name" data-i18n="formName">အမည် / ဆိုင်အမည် (Name)</label>
-            <input id="c-name" type="text" placeholder="ဥပမာ - ဦးအောင် / ရွှေမြန်မာ ဆေးဆိုင်" required />
+            <input id="c-name" type="text" data-i18n-placeholder="formNamePh" placeholder="ဥပမာ - ဦးအောင် / ရွှေမြန်မာ ဆေးဆိုင်" required />
           </div>
           <div class="field">
             <label for="c-contact" data-i18n="formPhone">ဖုန်းနံပါတ် သို့မဟုတ် Email</label>
-            <input id="c-contact" type="text" placeholder="09-xxxxxxxxx or name@example.com" required />
+            <input id="c-contact" type="text" data-i18n-placeholder="formPhonePh" placeholder="09-xxxxxxxxx or name@example.com" required />
           </div>
           <div class="field">
             <label for="c-type" data-i18n="formType">ဆက်သွယ်လိုသည့် အကြောင်းအရာ</label>
             <select id="c-type">
-              <option value="Wholesale">လက္ကား ကိုယ်စားလှယ် မှာယူရန် (Wholesale)</option>
-              <option value="Retail">လက်လီ စုံစမ်းဝယ်ယူရန် (Retail Customer)</option>
-              <option value="Overseas">ပြည်ပသို့ မှာယူတင်ပို့ရန် (Overseas Inquiry)</option>
+              <option value="Wholesale" data-i18n="optWholesale">လက္ကား ကိုယ်စားလှယ် မှာယူရန် (Wholesale)</option>
+              <option value="Retail" data-i18n="optRetail">လက်လီ စုံစမ်းဝယ်ယူရန် (Retail Customer)</option>
+              <option value="Overseas" data-i18n="optOverseas">ပြည်ပသို့ မှာယူတင်ပို့ရန် (Overseas Inquiry)</option>
             </select>
           </div>
           <div class="field contact-form__message">
             <label for="c-msg" data-i18n="formMsg">မေးမြန်းလိုသည့် အသေးစိတ်</label>
-            <textarea id="c-msg" rows="3"
+            <textarea id="c-msg" rows="3" data-i18n-placeholder="formMsgPh"
               placeholder="လိုအပ်သော ထုတ်ကုန်အမျိုးအစားနှင့် အရေအတွက်ကို ရေးသားပါ..."></textarea>
           </div>
           <button type="submit" class="btn btn--primary contact-form__submit" data-i18n="formSubmit">မက်ဆေ့ချ် ပေးပို့မည်</button>
@@ -465,8 +466,7 @@
       </div>
 
       <div class="footer__bottom">
-        <span>&copy; 2026 MAURIYA (mauriya.com) — Traditional Myanmar Medicine Production.Developed By Cho Lae Lae Yin
-          (2.12.2026)</span>
+        <span>&copy; 2026 MAURIYA (mauriya.com) — Traditional Myanmar Medicine Production. <small style="font-size: 0.42rem; opacity: 0.45;">Developed by CLLY(2.12.2026)</small></span>
       </div>
     </div>
   </footer>
